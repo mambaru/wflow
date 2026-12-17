@@ -1,3 +1,10 @@
-unusedFunction:./wflow/workflow.cpp
-*:./wflow/timer/private/croncpp/croncpp.h
-unknownMacro:*
+# Список подавлений ложных предупреждений cppcheck относительно корня проекта.
+
+# Для конкретной строки:
+# unusedFunction:./daemon/demod.cpp:1
+
+# Для всего файла:
+# unusedFunction:./daemon/demod.cpp
+
+# Для всего проекта:
+# unusedFunction:
